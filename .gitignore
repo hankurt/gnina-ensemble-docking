@@ -1,0 +1,19 @@
+# --- OS / editor junk ---
+.DS_Store
+*~
+
+# --- Docking outputs ---
+gnina_results/
+gnina_results_redock/
+*_out.pdbqt
+*_docked.sdf
+*.log
+concat*.pdb
+
+# --- Structures ---
+*.pdb
+*.pdbqt
+*.mol2
+
+# keep committed VMD template:
+!calc_RMSD_lig-complex.tcl
